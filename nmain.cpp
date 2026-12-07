@@ -1,0 +1,13 @@
+#include <iostream>
+#include "f.h"
+using namespace std;
+
+int main() {
+  FullName name1("Mr.", "Certified", 'F', "Programmer", "Khagga");
+  FullName name2(name1);
+  name2.setHonour("Chaudary");
+  name1.print();
+  cout << endl;
+  name2.print();
+  return 0;
+}
